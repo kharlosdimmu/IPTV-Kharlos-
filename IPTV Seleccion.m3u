@@ -139,5 +139,33 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/mast
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 
 
+ #EXTINF:-1,    FMTV online
+https://s2.tvdatta.com:3307/hybrid/play.m3u8
+
+ #EXTINF:-1,   Canal 10 Costa Rica 
+https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
+
+#EXTINF:-1,  Retro PLUS
+https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
+
+
+#EXTINF:-1,   Atacama tv
+https://v4.tustreaming.cl/atacamatv/index.m3u8
+
+#EXTINF:-1,    Retro TV Online
+https://stream.enlineatv.net/hls/retrotv/index.m3u8
+
+#EXTINF:-1,     Bayres tv
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+
+
+
+
+
+
+
+
+
+
 
 
